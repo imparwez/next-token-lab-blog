@@ -47,6 +47,7 @@ export default function Page() {
   useEffect(() => {
     const isAdminSaved = localStorage.getItem("ntl_admin") === "true";
     if (isAdminSaved) setIsAdmin(true);
+    window.scrollTo(0, 0);
   }, []);
 
   useEffect(() => {
@@ -85,8 +86,10 @@ export default function Page() {
   }, []);
 
   useEffect(() => {
-    if (!active) return;
-    setContent(active.content || "");
+    if (active) {
+      setContent(active.content || "");
+    }
+    window.scrollTo(0, 0);
   }, [active]);
 
   useEffect(() => {
@@ -98,6 +101,20 @@ export default function Page() {
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  const parseDate = (dateStr: string): Date => {
+    const months: Record<string, number> = {
+      'jan': 0, 'january': 0, 'feb': 1, 'february': 1, 'mar': 2, 'march': 2,
+      'apr': 3, 'april': 3, 'may': 4, 'jun': 5, 'june': 5, 'jul': 6, 'july': 6,
+      'aug': 7, 'august': 7, 'sep': 8, 'september': 8, 'oct': 9, 'october': 9,
+      'nov': 10, 'november': 10, 'dec': 11, 'december': 11
+    };
+    
+    const parts = dateStr.toLowerCase().split(/\s+/);
+    const month = months[parts[0]] || 0;
+    const year = parseInt(parts[1]) || new Date().getFullYear();
+    return new Date(year, month, 1);
+  };
 
   const filtered = posts.filter((p: Post) => {
     const matchesSearch = p.title.toLowerCase().includes(search.toLowerCase());
@@ -273,9 +290,9 @@ export default function Page() {
                 <div className="space-y-4 border-l-2 border-green-400/30 pl-6">
                   <div>
                     <div className="text-xs text-green-400 uppercase tracking-widest font-semibold">By MD Parwez</div>
-                    <div className="text-sm text-green-300 font-medium mt-1">AI/ML System Engineer • Right Token Engineer </div>
+                    <div className="text-sm text-green-300 font-medium mt-1">AI/ML System Engineer • Predicting Tokens & Building Intelligence </div>
                     <p className="text-base text-gray-200 mt-4 leading-relaxed">
-                    AI/ML Engineer with 4 years of intensive coursework and research in Artificial Intelligence and Machine Learning, along with 2+ years of hands-on experience building real-world AI solutions. Skilled in Machine Learning, Generative AI, Agentic AI, Data Science, advanced ML models, LLM architectures, and designing scalable, production-ready intelligent workflows.
+                    AI/ML Engineer with 4 years of intensive coursework and research in Artificial Intelligence and Machine Learning, along with 2+ years of hands-on experience building real-world AI solutions. Specialized in predicting next tokens, LLM fine-tuning, and advancing AI systems. Skilled in Machine Learning, Generative AI, Agentic AI, Data Science, advanced ML models, LLM architectures, and designing scalable, production-ready intelligent workflows.
                     </p>
                   </div>
                 </div>
@@ -349,6 +366,7 @@ export default function Page() {
             )}
 
             <section className="space-y-4 fade-in">
+              <p className="text-yellow-300 text-sm font-semibold uppercase tracking-widest mb-2">✨ AI Research is a Goldmine</p>
               <h2 className="text-2xl font-bold text-gray-200">Insights Library ({filtered.length})</h2>
               {filtered.length === 0 ? (
                 <div className="text-center py-12 text-gray-400">
@@ -356,7 +374,7 @@ export default function Page() {
                 </div>
               ) : (
                 <div className="grid md:grid-cols-3 gap-6">
-                  {filtered.map((p: Post, idx) => {
+                  {[...filtered].reverse().map((p: Post, idx) => {
                     const rt = p.content ? readingTime(p.content) : 3;
                     return (
                       <div 

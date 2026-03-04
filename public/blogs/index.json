@@ -1,5 +1,119 @@
 [
   {
+    "slug": "ai-ml-interview-guide",
+    "title": "AI/ML Interview Guide: Best Questions & Answers Explained",
+    "tag": "Interviews",
+    "date": "march 2026"
+  },
+  {
+    "slug": "Azure-AI-Foundry",
+    "title": "Azure AI Foundry: The Future of AI Development",
+    "tag": "Azure AI Foundry",
+    "date": "march 2026"
+  },
+  {
+    "slug": "agents-and-tool-calling",
+    "title": "AI Agents & Tool Calling Explained",
+    "tag": "GenAI",
+    "date": "march 2026"
+  },
+  {
+    "slug": "genai-frameworks-stack",
+    "title": "GenAI Frameworks & Stack",
+    "tag": "GenAI",
+    "date": "march 2026"
+  },
+  {
+    "slug": "genai-stack-architecture",
+    "title": "The Complete GenAI Stack Architecture",
+    "tag": "GenAI",
+    "date": "march 2026"
+  },
+  {
+    "slug": "chain-of-thought",
+    "title": "Chain of Thought Prompting",
+    "tag": "GenAI",
+    "date": "march 2026"
+  },
+  {
+    "slug": "langgraph-in-depth",
+    "title": "LangGraph In Depth: Stateful Agent Workflows",
+    "tag": "GenAI",
+    "date": "march 2026"
+  },
+  {
+    "slug": "langchain-deep-dive",
+    "title": "LangChain Deep Dive: Framework Explained",
+    "tag": "GenAI",
+    "date": "march 2026"
+  },
+  {
+    "slug": "mcp-deep-dive",
+    "title": "MCP Deep Dive: Advanced Concepts",
+    "tag": "GenAI",
+    "date": "march 2026"
+  },
+  {
+    "slug": "mcp-model-context-protocol",
+    "title": "Model Context Protocol (MCP) Deep Dive",
+    "tag": "GenAI",
+    "date": "march 2026"
+  },
+  {
+    "slug": "rlhf-instructgpt",
+    "title": "RLHF (My Fav): The Paper That Turned GPT into ChatGPT",
+    "tag": "AI Research",
+    "date": "march 2026"
+  },
+  {
+    "slug": "mixture-of-recursions",
+    "title": "Mixture-of-Recursions (MoR): Recursive Transformers",
+    "tag": "AI Research",
+    "date": "march 2026"
+  },
+  {
+    "slug": "rag-azure-deep-dive",
+    "title": "RAG on Azure: Deep Dive",
+    "tag": "RAG",
+    "date": "march 2026"
+  },
+  {
+    "slug": "rag-azure-production",
+    "title": "RAG in Production Using Azure AI",
+    "tag": "RAG",
+    "date": "march 2026"
+  },
+  {
+    "slug": "rag-foundations",
+    "title": "Retrieval-Augmented Generation (RAG) Explained",
+    "tag": "RAG",
+    "date": "march 2026"
+  },
+  {
+    "slug": "scaling-laws",
+    "title": "Scaling Laws Fundamentals",
+    "tag": "AI Research",
+    "date": "march 2026"
+  },
+  {
+    "slug": "vl-jepa",
+    "title": "V-JEPA: Learning World Models Without Labels",
+    "tag": "AI Research",
+    "date": "march 2026"
+  },
+  {
+    "slug": "attention-is-all-you-need",
+    "title": "Attention Is All You Need — Research Simplified",
+    "tag": "AI Research",
+    "date": "march 2026"
+  },
+  {
+    "slug": "attention-mechanism",
+    "title": "Attention Mechanism: Why RNN and LSTM Failed",
+    "tag": "AI Research",
+    "date": "march 2026"
+  },
+  {
     "slug": "transformer",
     "title": "Transformers Explained — How Attention Replaced Everything",
     "tag": "LLM",
